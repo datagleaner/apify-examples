@@ -1,0 +1,1 @@
+These examples call Actors that Data Gleaner no longer offers (private, deprecated or discontinued); they are kept for reference and will not run. Live examples are in the [main README](../README.md).

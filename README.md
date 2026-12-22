@@ -1,8 +1,8 @@
 # Data Gleaner Apify examples: Python and JavaScript
 
-Runnable code for every [Data Gleaner](https://apify.com/datagleaner) scraper on the Apify Store: Weibo, Bilibili, Xiaohongshu (RedNote), WeChat articles, Google Hotels, Google Trends, Google News, the Google Ads Transparency Center, website contact details, YouTube channel emails, sitemaps, web pages to Markdown, Medium, Behance, Telegram channels and job boards.
+Runnable code for [Data Gleaner](https://apify.com/datagleaner)'s Actors on the Apify Store: website contact details and emails, team pages, company domains and enrichment, website screenshots, public tenders and AI search visibility.
 
-Each scraper is pay-per-result: you pay only for the items it returns, with no subscription. Each example uses a small input, so a run costs cents.
+Each Actor is pay-per-event with no subscription; the header of each example gives its price. Each example uses a small input, so a run costs cents.
 
 ## Quick start
 
@@ -13,7 +13,7 @@ Get an API token from [Apify Console > Settings > API & Integrations](https://co
 ```bash
 pip install -r requirements.txt
 export APIFY_TOKEN=your_token
-python python/weibo-scraper.py
+python python/website-contact-details-scraper.py
 ```
 
 **JavaScript (Node.js 18+):**
@@ -21,7 +21,7 @@ python python/weibo-scraper.py
 ```bash
 npm install
 export APIFY_TOKEN=your_token
-node javascript/weibo-scraper.mjs
+node javascript/website-contact-details-scraper.mjs
 ```
 
 The Python examples use apify-client 3.x, where `call()` returns a run object, so the dataset ID is `run.default_dataset_id` (the old `run["defaultDatasetId"]` raises a TypeError). The JavaScript examples use `run.defaultDatasetId`.
@@ -31,29 +31,15 @@ The Python examples use apify-client 3.x, where `call()` returns a run object, s
 | Scraper | What it returns | Python | JavaScript |
 |---|---|---|---|
 | [Website Contact Details Scraper](https://apify.com/datagleaner/website-contact-details-scraper) | Emails, phones, own social accounts and contact pages of company websites | [python](python/website-contact-details-scraper.py) | [js](javascript/website-contact-details-scraper.mjs) |
-| [Sitemap URL Extractor](https://apify.com/datagleaner/sitemap-extractor) | Every page URL in a site's sitemaps, with lastmod | [python](python/sitemap-extractor.py) | [js](javascript/sitemap-extractor.mjs) |
-| [Google Hotels Scraper](https://apify.com/datagleaner/google-hotels-scraper) | Hotel prices for your dates, ratings and offers | [python](python/google-hotels-scraper.py) | [js](javascript/google-hotels-scraper.mjs) |
-| [Weibo Scraper](https://apify.com/datagleaner/weibo-scraper) | Sina Weibo posts by keyword or user, no login | [python](python/weibo-scraper.py) | [js](javascript/weibo-scraper.mjs) |
-| [Bilibili Scraper](https://apify.com/datagleaner/bilibili-scraper) | Bilibili videos, comments and danmaku | [python](python/bilibili-scraper.py) | [js](javascript/bilibili-scraper.mjs) |
-| [YouTube Channel Contacts](https://apify.com/datagleaner/youtube-channel-contacts) | YouTube channel emails and influencer contacts | [python](python/youtube-channel-contacts.py) | [js](javascript/youtube-channel-contacts.mjs) |
-| [App Developer Email Finder](https://apify.com/datagleaner/app-developer-email-finder) | Developer emails of Google Play, App Store, Steam and Chrome Web Store apps | [python](python/app-developer-email-finder.py) | [js](javascript/app-developer-email-finder.mjs) |
 | [Company Leadership & Team Page Scraper](https://apify.com/datagleaner/team-page-contacts) | Named people, titles and LinkedIn links from company team pages | [python](python/team-page-contacts.py) | [js](javascript/team-page-contacts.mjs) |
-| [Shopify Partner & Agency Contacts](https://apify.com/datagleaner/shopify-partner-contacts) | Shopify agencies with public email and phone, by country | [python](python/shopify-partner-contacts.py) | [js](javascript/shopify-partner-contacts.mjs) |
-| [Researcher Email Finder](https://apify.com/datagleaner/researcher-email-finder) | Researchers by topic with the email they published in PubMed | [python](python/researcher-email-finder.py) | [js](javascript/researcher-email-finder.mjs) |
-| Xiaohongshu (RedNote) Scraper | Xiaohongshu notes with stats | [python](python/xiaohongshu-rednote-scraper.py) | [js](javascript/xiaohongshu-rednote-scraper.mjs) |
-| WeChat Articles | Public WeChat official account articles as text and Markdown | [python](python/wechat-articles.py) | [js](javascript/wechat-articles.mjs) |
-| China Brand Report | What Chinese social media says about a brand | [python](python/china-brand-report.py) | [js](javascript/china-brand-report.mjs) |
-| Google Trends Scraper | Interest over time and Trending Now | [python](python/google-trends-scraper.py) | [js](javascript/google-trends-scraper.mjs) |
-| Google News Scraper | Google News articles with resolved publisher URLs | [python](python/google-news-scraper.py) | [js](javascript/google-news-scraper.mjs) |
-| Google Ads Transparency Scraper | Ads an advertiser runs, from the Ads Transparency Center | [python](python/google-ads-transparency-scraper.py) | [js](javascript/google-ads-transparency-scraper.mjs) |
-| Web to Markdown | Web pages as clean, LLM-ready Markdown | [python](python/web-to-markdown.py) | [js](javascript/web-to-markdown.mjs) |
-| Medium Scraper | Medium articles by tag, author or publication | [python](python/medium-scraper.py) | [js](javascript/medium-scraper.mjs) |
-| Behance Scraper | Behance projects and creatives | [python](python/behance-scraper.py) | [js](javascript/behance-scraper.mjs) |
-| Telegram Channel Scraper | Posts of public Telegram channels | [python](python/telegram-channel-scraper.py) | [js](javascript/telegram-channel-scraper.mjs) |
-| Career Site Jobs Scraper | Jobs from company career sites (Greenhouse, Lever, Workday and more) | [python](python/career-jobs-scraper.py) | [js](javascript/career-jobs-scraper.mjs) |
-| SEEK Jobs Scraper | SEEK Australia and New Zealand job listings | [python](python/seek-jobs-scraper.py) | [js](javascript/seek-jobs-scraper.mjs) |
+| [Cheap Website Email Extractor](https://apify.com/datagleaner/cheap-website-email-extractor) | Emails and phones of a list of websites | [python](python/cheap-website-email-extractor.py) | [js](javascript/cheap-website-email-extractor.mjs) |
+| [Company Domain Finder](https://apify.com/datagleaner/company-domain-finder) | The official website of a company from its name | [python](python/company-domain-finder.py) | [js](javascript/company-domain-finder.mjs) |
+| [Company Enrichment by Domain](https://apify.com/datagleaner/company-enrichment-by-domain) | Company name, address, phones and socials from a domain | [python](python/company-enrichment-by-domain.py) | [js](javascript/company-enrichment-by-domain.mjs) |
+| [Website Screenshot and PDF](https://apify.com/datagleaner/website-screenshot-pdf) | A PNG, JPEG or PDF of a web page | [python](python/website-screenshot-pdf.py) | [js](javascript/website-screenshot-pdf.mjs) |
+| [Tender Alerts](https://apify.com/datagleaner/tender-alerts) | Public tenders from TED and UK Contracts Finder | [python](python/tender-alerts.py) | [js](javascript/tender-alerts.mjs) |
+| [AI Search Visibility](https://apify.com/datagleaner/ai-search-visibility) | Whether Gemini answers mention your brand and competitors | [python](python/ai-search-visibility.py) | [js](javascript/ai-search-visibility.mjs) |
 
-Scrapers without a link are publishing to the Store this week; until then, see [apify.com/datagleaner](https://apify.com/datagleaner).
+Examples for Actors that are no longer offered are in [retired/](retired/).
 
 ## Use with AI agents (MCP)
 

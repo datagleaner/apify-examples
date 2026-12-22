@@ -1,8 +1,8 @@
 """Company Leadership and Team Page Scraper (Data Gleaner).
 
 Store: https://apify.com/datagleaner/team-page-contacts
-Price: $0.002 per named person found on a company's own site; domains with no team page are free.
-This run takes at most 5 people from each of 2 domains, so it costs at most $0.02.
+Price: $0.008 per named person found on a company's own site; domains with no team page are free.
+This run takes at most 5 people from each of 2 domains, so it costs at most $0.08.
 
 Run:
     pip install apify-client
