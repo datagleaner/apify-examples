@@ -1,10 +1,3 @@
-// Company name, address, phones and socials from a domain: Data Gleaner's Company Enrichment by Domain.
-//
-// Store: https://apify.com/datagleaner/company-enrichment-by-domain
-// Price: US$0.002 per enriched company until 3 January 2027, US$0.004 from 4 January 2027.
-// This run looks up 3 domains, so it costs at most US$0.006 (US$0.012 from 4 January 2027).
-//
-// Run: npm install apify-client && APIFY_TOKEN=... node company-enrichment-by-domain.mjs
 import { ApifyClient } from 'apify-client';
 
 const client = new ApifyClient({ token: process.env.APIFY_TOKEN });

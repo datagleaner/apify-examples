@@ -1,11 +1,3 @@
-"""Public tenders from TED and UK Contracts Finder: Data Gleaner's Tender Alerts.
-
-Store: https://apify.com/datagleaner/tender-alerts
-Price: US$0.003 per notice plus US$0.005 per run.
-This run returns at most 5 notices, so it costs at most US$0.02.
-
-Run: pip install apify-client && APIFY_TOKEN=... python tender-alerts.py
-"""
 import os
 
 from apify_client import ApifyClient

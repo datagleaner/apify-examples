@@ -1,11 +1,3 @@
-"""A PNG, JPEG or PDF of a web page: Data Gleaner's Website Screenshot and PDF.
-
-Store: https://apify.com/datagleaner/website-screenshot-pdf
-Price: US$0.003 per captured page on the Free plan; higher Apify plans pay less.
-This run captures 1 page, so it costs at most US$0.003.
-
-Run: pip install apify-client && APIFY_TOKEN=... python website-screenshot-pdf.py
-"""
 import os
 
 from apify_client import ApifyClient
