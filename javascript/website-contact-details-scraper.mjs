@@ -1,7 +1,7 @@
 // Extract emails, phones and social profiles from websites with Data Gleaner's
 // Website Contact Details Scraper: https://apify.com/datagleaner/website-contact-details-scraper
 //
-// Price: US$5.00 per 1,000 websites with an email on the Free plan (US$0.005 each); higher Apify plans pay less.
+// Price: US$5.00 per 1,000 websites with an email on the Free and Starter plans (US$0.005 each); Scale and Business pay less.
 // Every other site, including sites with only phones or socials, is free. The Actor returns one item per input
 // website, so the 3-site list below caps the run at 3 items and costs at most about US$0.015.
 //
